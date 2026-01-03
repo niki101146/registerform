@@ -1,0 +1,29 @@
+.rform{
+    text-align: left;
+    border-radius: 5px solid black;
+    padding: 50px;
+    width: 300px;
+    display: block;
+    margin: 50px auto;
+    border-radius: 30px;
+    background-color: pink;
+
+}
+body{
+    background-image:url(./235b5a2192546bd3e2feba4138d4627a.jpg);
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  background: #e667ab;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
